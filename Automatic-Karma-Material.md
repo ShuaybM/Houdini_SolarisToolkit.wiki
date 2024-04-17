@@ -53,6 +53,14 @@ Add a filter if needed, to only select textures with a certain string in them
 
 ![karma_add_filter_if_needed](https://github.com/ShuaybM/Houdini_SolarisToolkit/assets/41960930/5671fcfa-ccc5-44d9-943b-a05953231182)
 
+Example of where you need a filter
+
+![filter_textures](https://github.com/ShuaybM/Houdini_SolarisToolkit/assets/41960930/3b4d716a-bd4b-4937-9159-ee715d2704d7)
+
+Example of where you don't need a texture
+
+![non_filter_textures](https://github.com/ShuaybM/Houdini_SolarisToolkit/assets/41960930/5ce3213e-188c-47b2-a035-96089b3c1ecb)
+
 Enjoy a Karma ready material automatically set up
 
 ![material_made](https://github.com/ShuaybM/Houdini_SolarisToolkit/assets/41960930/adf85a35-8a6c-4d2b-9946-b41d90842c7d)
