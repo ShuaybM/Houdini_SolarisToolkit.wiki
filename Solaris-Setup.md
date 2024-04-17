@@ -5,7 +5,7 @@ The plugin will prompt you with a text box where you can input a string. This sh
 It generates the node tree to be filled with a typical scene assembly, and import any nodes matching the string you gave it as SOP Imports, setting the stage path to 'geometry' followed by the node name. 
 And there you have it! A complete Solaris scene which is free to be modified however you want
 
-## KNOWN ISSUES:
+## Known issues:
 The light mixer is not prelinked to the lights. This is being looked into 
 
 
@@ -41,7 +41,7 @@ The light mixer is not prelinked to the lights. This is being looked into
 
 
 
-## USAGE:
+## Usage:
 
 
 ![render_box](https://github.com/ShuaybM/Houdini_SolarisToolkit/assets/41960930/e0cfc572-94df-4431-9f8a-3eb40abce099)
