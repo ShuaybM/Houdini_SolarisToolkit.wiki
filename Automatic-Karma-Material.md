@@ -64,3 +64,9 @@ Example of where you don't need a texture
 Enjoy a Karma ready material automatically set up
 
 ![material_made](https://github.com/ShuaybM/Houdini_SolarisToolkit/assets/41960930/adf85a35-8a6c-4d2b-9946-b41d90842c7d)
+
+Can be used straight away (will be auto linked soon!)
+
+![karma_final](https://github.com/ShuaybM/Houdini_SolarisToolkit/assets/41960930/600e1459-c45b-4377-9cdd-e464295f145d)
+
+
